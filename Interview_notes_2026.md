@@ -11,8 +11,9 @@ public class _05_GroupAnagramWords {
         );
 
 
-      Map<String,List<String>>  anagramGroups= someList.stream().collect(Collectors.groupingBy((word)->{
-              char[] arr=word.toCharArray();
+      Map<String,List<String>>  anagramGroups= 
+               someList.stream().collect(Collectors.groupingBy((word)->{
+               char[] arr=word.toCharArray();
                Arrays.sort(arr);
                return new String(arr);
         }));
