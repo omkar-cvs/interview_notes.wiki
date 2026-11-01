@@ -1,8 +1,8 @@
 Welcome to the interview_notes wiki!
 
-public class _05_GroupAnagramWords {
+public class ProgramsList_2026 {
     public static void main(String[] args) {
-        groutAgargramWords();
+        
     }
 
     public static void groutAgargramWords(){
