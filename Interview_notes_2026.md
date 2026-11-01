@@ -8,7 +8,15 @@ public class ProgramsList_2026 {
     public static void groutAgargramWords(){
         List<String> someList = Arrays.asList(
                 "bad", "app", "sad", "mad", "dab", "pge", "bda", "ppa", "das", "dba"
-        );
+        );        
+       
+       /* //outpup: 
+		app  : [app, ppa]
+		ads  : [sad, das]
+		abd  : [bad, dab, bda, dba]
+		adm  : [mad]
+		egp  : [pge]
+       */
 
 
       Map<String,List<String>>  anagramGroups= 
@@ -18,10 +26,8 @@ public class ProgramsList_2026 {
                return new String(arr);
         }));
 
-      List<List<String>> listOfAnagrams=new ArrayList<>(anagramGroups.values());
-        System.out.println(listOfAnagrams);
-
-
-
+       anagramGroups.forEach((k,v)->{
+            System.out.println(k+"  : "+v);
+        });
     }
 }
