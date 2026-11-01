@@ -48,9 +48,9 @@ public static void groutAgargramWords(){
 --------------------------------------------------------
 
 public static void findAllPairSumEqualsTargetValue(int[] a,int targetValue)
-
 {
-        boolean found= IntStream.range(0,a.length).boxed()
+       
+ boolean found= IntStream.range(0,a.length).boxed()
                 .flatMap(
                         i->IntStream.range(i+1,a.length)
                                 .mapToObj(j->new int[]{a[i],a[j]})
