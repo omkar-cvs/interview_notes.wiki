@@ -37,14 +37,15 @@ public static void groutAgargramWords(){
 	
 	
 ----------------------Program(002)----------------------
+
 	input:
 		 num = {1, -2, 4, 0, 5, -3};
 		 int targetValue = -2;
       output: 
 		 (1 ,  -3)
 		 (-2 ,  0)	 
---------------------------------------------------------
- 
+
+-------------------------------------------------------- 
         boolean found= IntStream.range(0,a.length).boxed()
                 .flatMap(
                         i->IntStream.range(i+1,a.length)
