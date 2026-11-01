@@ -44,7 +44,7 @@ public static void groutAgargramWords(){
 		 (1 ,  -3)
 		 (-2 ,  0)	 
 --------------------------------------------------------
-   public static void findAllPairSumEqualsTargetValue(int[] a,int targetValue){
+ 
         boolean found= IntStream.range(0,a.length).boxed()
                 .flatMap(
                         i->IntStream.range(i+1,a.length)
@@ -60,7 +60,7 @@ public static void groutAgargramWords(){
         if(!found){
             System.out.println("No Pair Found");
         }
-    }	
+   
                    
 --------------------------------------------------------
 
